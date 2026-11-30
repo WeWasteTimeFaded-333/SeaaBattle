@@ -1,0 +1,10 @@
+C:\Users\ascend\Downloads\FightShip-master\FightShip-master\FightShip\obj\Debug\FightShip.csproj.AssemblyReference.cache
+C:\Users\ascend\Downloads\FightShip-master\FightShip-master\FightShip\bin\Debug\FightShip.exe.config
+C:\Users\ascend\Downloads\FightShip-master\FightShip-master\FightShip\bin\Debug\FightShip.exe
+C:\Users\ascend\Downloads\FightShip-master\FightShip-master\FightShip\bin\Debug\FightShip.pdb
+C:\Users\ascend\Downloads\FightShip-master\FightShip-master\FightShip\obj\Debug\FightShip.FightShip.resources
+C:\Users\ascend\Downloads\FightShip-master\FightShip-master\FightShip\obj\Debug\FightShip.Properties.Resources.resources
+C:\Users\ascend\Downloads\FightShip-master\FightShip-master\FightShip\obj\Debug\FightShip.csproj.GenerateResource.cache
+C:\Users\ascend\Downloads\FightShip-master\FightShip-master\FightShip\obj\Debug\FightShip.csproj.CoreCompileInputs.cache
+C:\Users\ascend\Downloads\FightShip-master\FightShip-master\FightShip\obj\Debug\FightShip.exe
+C:\Users\ascend\Downloads\FightShip-master\FightShip-master\FightShip\obj\Debug\FightShip.pdb
